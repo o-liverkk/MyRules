@@ -26,13 +26,13 @@
     "reverse_mapping": true
   },
   "outbounds": [
-    {"tag": "🚀 节点选择", "type": "selector", "outbounds": ["手动选择", "❔ 其它节点"]},
-    {"tag": "📺 Bili", "type": "selector", "outbounds": ["🇭🇰 香港节点", "🇹🇼 台湾节点", "🇺🇲 美国节点", "DIRECT"]},
+    {"tag": "🚀 节点选择", "type": "selector", "outbounds": []},
+    {"tag": "📺 Bili", "type": "selector", "outbounds": ["DIRECT", "🚀 节点选择", "🇭🇰 香港节点", "🇹🇼 台湾节点", "🇺🇲 美国节点", "DIRECT"]},
     {"tag": "📲 电报消息", "type": "selector", "outbounds": ["🇸🇬 狮城节点", "🚀 节点选择", "DIRECT"]},
     {"tag": "🎮 Steam", "type": "selector", "outbounds": ["DIRECT", "🚀 节点选择"]},
     {"tag": "👨 Yandex", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
     {"tag": "👨 爷的规则_AI", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
-    {"tag": "👨 爷的规则_HoYoverse", "type": "selector", "outbounds": ["手动选择", "❔ 其它节点", "DIRECT"]},
+    {"tag": "👨 爷的规则_HoYoverse", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
     {"tag": "👨 爷的规则_eh", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
     {"tag": "👨 爷的规则_Github", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
     {"tag": "👨 爷的规则_JP", "type": "selector", "outbounds": ["🇯🇵 日本节点", "🚀 节点选择", "DIRECT"]},
@@ -53,7 +53,7 @@
     {"tag": "🇹🇼 台湾节点", "type": "selector", "outbounds": []},
     {"tag": "❔ 其它节点", "type": "selector", "outbounds": []},
     {"tag": "自动选择", "type": "urltest", "outbounds": [], "url": "https://clients1.google.com/generate_204", "interval": "30m", "tolerance": 100},
-    {"tag": "GLOBAL", "type": "selector", "outbounds": ["🚀 节点选择", "🚀 手动切换", "📲 电报消息", "🎮 Steam", "👨 Yandex", "👨 爷的规则_AI", "👨 爷的规则_HoYoverse", "👨 爷的规则_eh", "👨 爷的规则_Github", "👨 爷的规则_JP", "❤️ Emby", "🌍 国外媒体", "🌏 国内媒体", "📹 油管视频", "📺 巴哈姆特", "📺 Bili", "🎥 奈飞视频", "Ⓜ️ 微软服务", "DIRECT", "🐟 漏网之鱼", "🇭🇰 香港节点", "🇯🇵 日本节点", "🇺🇲 美国节点", "🇸🇬 狮城节点", "🇹🇼 台湾节点", "❔ 其它节点", "日本手动", "狮城手动", "香港手动", "美国手动", "手动选择", "自动选择", "延迟辅助"]},
+    {"tag": "GLOBAL", "type": "selector", "outbounds": ["🚀 节点选择", "🚀 手动切换", "📲 电报消息", "🎮 Steam", "👨 Yandex", "👨 爷的规则_AI", "👨 爷的规则_HoYoverse", "👨 爷的规则_eh", "👨 爷的规则_Github", "👨 爷的规则_JP", "❤️ Emby", "🌍 国外媒体", "🌏 国内媒体", "📹 油管视频", "📺 巴哈姆特", "📺 Bili", "🎥 奈飞视频", "Ⓜ️ 微软服务", "DIRECT", "🐟 漏网之鱼", "🇭🇰 香港节点", "🇯🇵 日本节点", "🇺🇲 美国节点", "🇸🇬 狮城节点", "🇹🇼 台湾节点", "❔ 其它节点", "自动选择"]},
     {"tag": "DIRECT", "type": "direct", "domain_resolver": "ali"}
   ],
   "http_clients": [
