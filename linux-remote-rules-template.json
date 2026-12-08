@@ -195,14 +195,6 @@
       "path": "/etc/sing-box/cache.db",
       "store_dns": true
     },
-    "clash_api": {
-      "external_controller": "0.0.0.0:9095",
-      "external_ui": "/etc/sing-box/ui",
-      "external_ui_download_url": "https://gh-proxy.org/https://github.com/Zephyruso/zashboard/archive/refs/heads/gh-pages.zip",
-      "secret": "passwd",
-      "default_mode": "Rule"
-    }
-  },
   "certificate": {
     "store": "chrome"
   },
