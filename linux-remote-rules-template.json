@@ -27,7 +27,7 @@
   },
   "outbounds": [
     {"tag": "🚀 节点选择", "type": "selector", "outbounds": []},
-    {"tag": "📺 Bili", "type": "selector", "outbounds": ["DIRECT", "🚀 节点选择", "🇭🇰 香港节点", "🇹🇼 台湾节点", "🇺🇲 美国节点", "DIRECT"]},
+    {"tag": "📺 Bili", "type": "selector", "outbounds": ["DIRECT", "🚀 节点选择", "🇭🇰 香港节点", "🇹🇼 台湾节点", "🇺🇲 美国节点"]},
     {"tag": "📲 电报消息", "type": "selector", "outbounds": ["🇸🇬 狮城节点", "🚀 节点选择", "DIRECT"]},
     {"tag": "🎮 Steam", "type": "selector", "outbounds": ["DIRECT", "🚀 节点选择"]},
     {"tag": "👨 Yandex", "type": "selector", "outbounds": ["🚀 节点选择", "DIRECT"]},
