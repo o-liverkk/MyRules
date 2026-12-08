@@ -195,6 +195,7 @@
       "path": "/etc/sing-box/cache.db",
       "store_dns": true
     },
+  },
   "certificate": {
     "store": "chrome"
   },
