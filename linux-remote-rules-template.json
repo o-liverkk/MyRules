@@ -129,7 +129,7 @@
       {"tag": "mihomo-26-niconico", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/Niconico/Niconico.json"},
       {"tag": "mihomo-28-myrules-eh", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://github.com/senshinya/singbox_ruleset/raw/refs/heads/main/rule/EHGallery/EHGallery.json"},
       {"tag": "mihomo-29-yandex", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/Yandex/Yandex.json"},
-      {"tag": "mihomo-31-advertising", "type": "remote", "format": "binary", "url": "https://magicrule.pages.dev/data/_shared/artifacts/Advertising_source-srs_f9d7aefe3e34e654.srs"},
+      {"tag": "mihomo-31-advertising", "type": "remote", "format": "binary", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/Advertising/Advertising.srs"},
       {"tag": "mihomo-32-myrules-ban", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://github.com/o-liverkk/MyRules/raw/refs/heads/main/MyRules_ban.json"},
       {"tag": "mihomo-33-zhihuads", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/ZhihuAds/ZhihuAds.json"},
       {"tag": "mihomo-34-steamcn", "type": "remote", "format": "source", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/senshinya/singbox_ruleset/main/rule/SteamCN/SteamCN.json"},
