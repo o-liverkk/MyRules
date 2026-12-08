@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "vivo.com.cn",
+        "tly33.com",
+        "jindouyun.pao1.site"
+      ],
+      "domain_keyword": [
+        "app.moegirl.org.cn/ads"
+      ]
+    }
+  ]
+}
